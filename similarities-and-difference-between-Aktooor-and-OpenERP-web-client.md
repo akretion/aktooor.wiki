@@ -12,7 +12,7 @@ However, at this stage, the purpose of Aktooor is not to re-create a full blown 
 
 ## The real motivation behind Aktooor
 
-The real motivation behind Aktooor lies elsewhere: the ability to efficiently create Ruby forms for OpenERP, specially for safe authenticated users, with the maximum freedom the Rails ecosystem allows. **That is Aktooor is for building highly customized Ruby front-ends to OpenERP, trading the RAD efficiency for OpenERP back-end dev for maximum flexibility instead.**
+The real motivation behind Aktooor lies elsewhere: the ability to efficiently create Ruby forms for OpenERP, specially for safe authenticated users, with the maximum freedom the Rails ecosystem allows. **That is Aktooor is for building highly customized Ruby front-ends to OpenERP, trading the RAD efficiency of the OpenERP back-end dev for maximum flexibility instead.**
 
 In fact, the reason Aktooor emulates OpenERP web-client on the surface is mostly for testing purposes: to ensure that all possible fields and widgets can properly be transposed in the simple_form API.
 
