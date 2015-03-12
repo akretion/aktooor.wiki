@@ -17,6 +17,7 @@ Then an ooor_form_for you can included o2m nested associations with simple_field
 
 You can specify the view template for the display of the existing o2m records and for the edition of the new ones created inline inside the simple_fields_for block.
 In this example, 'image' is a partial suh as _image.html.erb:
+
 ```html
 <div class='nested-fields col-sm-6 center-block'>
 
